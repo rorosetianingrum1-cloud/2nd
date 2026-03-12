@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy 2nd Anniversary ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Playfair+Display:wght@500&display=swap" rel="stylesheet">
+
+<style>
+body{
+margin:0;
+font-family:Poppins, Arial;
+background:linear-gradient(135deg,#7a1f2b,#f8c8dc,#f7efe5);
+color:#333;
+overflow-x:hidden;
+text-align:center;
+}
+
+section{
+min-height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+padding:40px;
+opacity:0;
+transform:translateY(40px);
+transition:1s;
+}
+
+section.show{
+opacity:1;
+transform:translateY(0);
+}
+
+h1{
+font-family:"Playfair Display";
+font-size:40px;
+color:#7a1f2b;
+}
+
+h2{
+color:#7a1f2b;
+font-family:"Playfair Display";
+}
+
+p{
+max-width:600px;
+line-height:1.8;
+font-size:16px;
+}
+
+button{
+padding:12px 25px;
+border:none;
+border-radius:30px;
+background:#7a1f2b;
+color:white;
+font-size:16px;
+cursor:pointer;
+transition:.3s;
+margin-top: 10px;
+}
+
+button:hover{
+transform:scale(1.1);
+background:#a8324a;
+}
+
+input{
+padding:12px;
+border-radius:15px;
+border:1px solid #ccc;
+text-align: center;
+outline: none;
+width: 200px;
+margin-bottom: 10px;
+}
+
+.card{
+background:white;
+padding:20px;
+border-radius:20px;
+margin:10px;
+box-shadow:0 8px 20px rgba(0,0,0,0.1);
+max-width:300px;
+}
+
+.container{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+}
+
+#hari-count {
+font-size: 20px;
+font-weight: bold;
+color: #7a1f2b;
+background: rgba(255,255,255,0.5);
+padding: 10px 20px;
+border-radius: 50px;
+margin: 10px 0;
+}
+
+#surprise{
+display:none;
+animation:fade 2s;
+flex-direction: column;
+}
+
+@keyframes fade{
+from{opacity:0}
+to{opacity:1}
+}
+
+.heart{
+position:fixed;
+top:-10px;
+font-size:20px;
+animation:fall 6s linear infinite;
+pointer-events: none;
+}
+
+@keyframes fall{
+to{
+transform:translateY(100vh);
+}
+}
+</style>
+</head>
+
+<body>
+
+<section class="show">
+<h1>Hai Sayangg❤️</h1>
+<p>
+Aku bikin sesuatu kecil ini khusus buat kamu.<br>
+Bukan hadiah mahal. Bukan sesuatu yang bisa dibungkus kertas.<br><br>
+Tapi sesuatu yang isinya…GATAU DEH APA LIAT AJA HEHEE
+</p>
+<button onclick="scrollNext()">Masuk Yuk ✨</button>
+</section>
+
+<section>
+<h2>Hari Kita Bersama</h2>
+<p>Tidak terasa sudah 2 tahun kita berjalan bersama.</p>
+<div id="hari-count"></div>
+<p>Terima kasih sudah tetap bertahan sampai hari ini.</p>
+</section>
+
+<section>
+<h2>Awal Cerita Kita</h2>
+<p>
+Jujur aku nggak pernah nyangka kita bakal sampai sejauh ini.<br><br>
+Awalnya kita engga saling kenal, sampai akhirnya kita jadi sedeket ini, jadi teman buat ngobrol, ketawa bareng, 
+sampai akhirnya kamu jadi seseorang yang entah kenapa selalu aku pikirkan.<br><br>
+Dan tanpa sadar… kamu jadi rumah yang nyaman. HOEEKKK MALU BANGET NGETIK GINI.
+</p>
+</section>
+
+<section>
+
+<h2>Hal yang Diam-Diam Aku Suka Dari Kamu</h2>
+
+<d>
+Aku suka cara kamu tertawa.
+
+Aku suka cara kamu cerita sesuatu dengan semangat.
+
+Aku suka ketika kamu menjadi dirimu sendiri, tanpa perlu berpura-pura jadi orang lain.
+
+Dan yang paling aku suka...
+
+kehadiran kamu.
+</p>
+</section>
+
+<section>
+<h2>Hal-Hal Kecil yang Aku Ingat</h2>
+<div class="container">
+<div class="card">😆<br>Waktu kita ketawa karena hal yang sebenarnya nggak lucu. Ngeributin hal-hal kecil.</div>
+<div class="card">🍜<br>Momen makan bareng yang rasanya lebih enak dari biasanya.</div>
+<div class="card">📱<br>Chat random tengah malam yang tiba-tiba jadi obrolan panjang.</div>
+<div class="card">🤍<br>Cara kamu bikin hari biasa terasa lebih berarti.</div>
+</div>
+</section>
+
+<section id="trigger">
+<h2>Pesan Rahasia</h2>
+<p>Masukkan tanggal jadian kita (DDMM)</p>
+<input type="password" id="pass" placeholder="Contoh: 23617">
+<br>
+<button onclick="cek()">Buka Pesan</button>
+<p id="notif-salah"></p>
+</section>
+
+<section id="surprise">
+<h1>🎁 Surprise</h1>
+<p>
+Terima kasih sudah hadir di hidupku.<br><br>
+Terima kasih untuk semua hal kecil, semua cerita, semua tawa, 
+bahkan semua momen random yang mungkin kelihatannya biasa aja.<br><br>
+Aku nggak tahu masa depan akan seperti apa. Tapi satu hal yang aku tahu... 
+aku senang berjalan sampai sejauh ini sama kamu. LOVE U SAYANGKUU
+</p>
+<h2>Happy 2nd Anniversary Sayangg ❤️</h2>
+<p>
+PS: Kalau nanti kita baca ini lagi di masa depan, semoga kita bisa senyum dan bilang: 
+“Eh… ternyata kita sudah sejauh ini ya.”
+</p>
+</section>
+
+<script>
+// SCROLL FUNCTION
+function scrollNext(){
+window.scrollBy({
+top:window.innerHeight,
+behavior:"smooth"
+});
+}
+
+// HITUNG HARI (23 AGUSTUS 2022)
+let start = new Date("2024-04-24");
+let now = new Date();
+let diff = now - start;
+let days = Math.floor(diff / (1000*60*60*24));
+document.getElementById("hari-count").innerHTML = "Kita sudah bersama selama " + days + " hari ❤️";
+
+// PASSWORD CHECK
+function cek(){
+let pass = document.getElementById("pass").value;
+if(pass == "24424"){
+document.getElementById("surprise").style.display = "flex";
+document.getElementById("notif-salah").innerHTML = "Berhasil! Coba scroll ke bawah ❤️";
+window.scrollBy({
+top: 400,
+behavior: "smooth"
+});
+} else {
+alert("Password salah 😜");
+}
+}
+
+// SCROLL ANIMATION
+const sections = document.querySelectorAll("section");
+window.addEventListener("scroll", () => {
+sections.forEach(sec => {
+const top = sec.getBoundingClientRect().top;
+if(top < window.innerHeight - 100){
+sec.classList.add("show");
+}
+});
+});
+
+// ANIMASI HATI
+function hearts(){
+let heart = document.createElement("div");
+heart.className = "heart";
+heart.innerHTML = "❤️";
+heart.style.left = Math.random() * 100 + "vw";
+heart.style.animationDuration = (3 + Math.random() * 3) + "s";
+document.body.appendChild(heart);
+setTimeout(() => { heart.remove() }, 6000);
+}
+setInterval(hearts, 800);
+</script>
+
+</body>
+</html>
